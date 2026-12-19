@@ -1,0 +1,14 @@
+defect_category,label,review_rule,questions,candidate_pass,candidate_fail,silently_wrong,loud_error
+none_correct,No defect,Candidate already encodes every business rule.,6,6,0,0,0
+wrong_status_filter,Wrong / missing status filter,Revenue and counts must state which order statuses count; cancelled/refunded/pending never count as revenue.,3,0,3,3,0
+join_fanout_double_count,Join fanout / double-count,Joining two one-to-many sides (items x payments) multiplies rows; aggregate each side separately before joining.,3,0,3,3,0
+null_handling,NULL handling,NOT IN over a nullable column returns nothing; AVG/COUNT silently skip NULLs. Use NOT EXISTS and COALESCE where NULL has a business meaning.,2,0,2,2,0
+date_boundary,Date-boundary off-by-one,Timestamps need half-open ranges (>= start AND < next period); BETWEEN / <= on dates drops the last day's daytime rows.,3,0,3,3,0
+aggregation_grain,Aggregation grain,Average of lines is not average of orders; grouping by a non-unique name merges different customers/products.,2,0,2,2,0
+count_vs_count_distinct,COUNT vs COUNT DISTINCT,Counting joined rows is not counting distinct customers/products.,2,0,2,2,0
+wrong_join_type,Wrong join type / anti-join,INNER JOIN drops the zero rows the question asked for; 'never' questions need LEFT JOIN ... IS NULL or NOT EXISTS.,2,0,2,2,0
+integer_division_rounding,Integer division / rounding,SQLite integer division truncates; percentages need * 100.0 and deliberate rounding.,2,0,2,2,0
+case_sensitive_text,Case-sensitive text filter,Raw text has case/whitespace variants; normalise with LOWER(TRIM(...)) on both filter and grouping.,2,0,2,2,0
+missing_limit_tiebreak,Missing LIMIT / tiebreak,"'Top N' needs LIMIT N and a deterministic tiebreak, or the answer changes run to run.",1,0,1,1,0
+having_vs_where,HAVING vs WHERE,Thresholds on aggregates belong in HAVING; the same threshold in WHERE filters raw lines first.,1,0,1,1,0
+schema_hallucination,Schema hallucination (loud error),"Invented column names fail loudly -- the safest failure, caught before any number is believed.",1,0,1,0,1

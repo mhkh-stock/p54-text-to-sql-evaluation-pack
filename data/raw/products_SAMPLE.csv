@@ -1,0 +1,88 @@
+product_id,sku,product_name,category,unit_price_pkr,unit_cost_pkr,is_active
+1,SKU-0001,Basmati Rice 5kg,Groceries,4180,3140,1
+2,SKU-0002,Basmati Rice 5kg (Pack 2),GROCERIES,5860,4684,1
+3,SKU-0003,Basmati Rice 5kg (Pack 3),Groceries,8920,,1
+4,SKU-0004,Cooking Oil 3L,Groceries,4790,3356,1
+5,SKU-0005,Cooking Oil 3L (Pack 2),GROCERIES,2310,1540,1
+6,SKU-0006,Cooking Oil 3L (Pack 3),Groceries,5430,4224,1
+7,SKU-0007,Sugar 10kg,Groceries,4680,3147,1
+8,SKU-0008,Sugar 10kg (Pack 2),Groceries,8580,6849,1
+9,SKU-0009,Sugar 10kg (Pack 3),Groceries,5990,5007,1
+10,SKU-0010,Wheat Flour 20kg,Groceries,2170,1479,1
+11,SKU-0011,Wheat Flour 20kg (Pack 2),groceries,9440,7898,1
+12,SKU-0012,Wheat Flour 20kg (Pack 3),Groceries,1930,1518,1
+13,SKU-0013,Lentils 2kg,Groceries,1930,1430,1
+14,SKU-0014,Lentils 2kg (Pack 2),groceries,6040,4555,1
+15,SKU-0015,Lentils 2kg (Pack 3),Groceries,6470,4757,1
+16,SKU-0016,Tea 950g, Groceries ,1330,884,1
+17,SKU-0017,Tea 950g (Pack 2),GROCERIES,3360,,0
+18,SKU-0018,Tea 950g (Pack 3),groceries,5070,,1
+19,SKU-0019,Cola 1.5L x6,Beverages,3500,2787,1
+20,SKU-0020,Cola 1.5L x6 (Pack 2),BEVERAGES,3260,2355,0
+21,SKU-0021,Basmati Rice 5kg,Beverages,6900,4640,1
+22,SKU-0022,Basmati Rice 5kg (Pack 2),Beverages,4370,3423,1
+23,SKU-0023,Basmati Rice 5kg (Pack 3), Beverages ,730,520,1
+24,SKU-0024,Cooking Oil 3L,beverages,430,302,1
+25,SKU-0025,Cooking Oil 3L (Pack 2),Beverages,800,640,1
+26,SKU-0026,Cooking Oil 3L (Pack 3),Beverages,2230,1658,1
+27,SKU-0027,Sugar 10kg, Beverages ,7800,6049,0
+28,SKU-0028,Sugar 10kg (Pack 2),Beverages,3920,2694,1
+29,SKU-0029,Energy Drink x24 (Pack 2),Beverages,4750,3834,1
+30,SKU-0030,Energy Drink x24 (Pack 3),Beverages,200,,1
+31,SKU-0031,Milk 1L x12,beverages,4510,,1
+32,SKU-0032,Milk 1L x12 (Pack 2),Beverages,760,580,1
+33,SKU-0033,Milk 1L x12 (Pack 3),BEVERAGES,7860,5964,1
+34,SKU-0034,Detergent 3kg,Household,6640,5543,1
+35,SKU-0035,Detergent 3kg (Pack 2),Household,4510,3618,1
+36,SKU-0036,Detergent 3kg (Pack 3),Household,8830,5564,1
+37,SKU-0037,Dish Soap x12,household,7480,5089,0
+38,SKU-0038,Dish Soap x12 (Pack 2),Household,2810,2377,0
+39,SKU-0039,Dish Soap x12 (Pack 3),Household,8220,6534,1
+40,SKU-0040,Floor Cleaner 1L,Household,3510,2902,1
+41,SKU-0041,Floor Cleaner 1L (Pack 2),Household,8640,,1
+42,SKU-0042,Floor Cleaner 1L (Pack 3),Household,1580,1084,1
+43,SKU-0043,Tissue Box x10,household,1420,915,1
+44,SKU-0044,Tissue Box x10 (Pack 2),Household,1180,790,1
+45,SKU-0045,Tissue Box x10 (Pack 3),Household,6200,4167,1
+46,SKU-0046,Bleach 2L,Household,1130,760,0
+47,SKU-0047,Bleach 2L (Pack 2),Household,410,,1
+48,SKU-0048,Bleach 2L (Pack 3),Household,5010,3322,1
+49,SKU-0049,Shampoo 400ml,personal care,5410,3830,1
+50,SKU-0050,Shampoo 400ml (Pack 2),PERSONAL CARE,1560,1059,1
+51,SKU-0051,Shampoo 400ml (Pack 3),Personal care,4790,3858,1
+52,SKU-0052,Soap Bar x6,Personal Care,6600,4245,1
+53,SKU-0053,Soap Bar x6 (Pack 2),personal care,660,543,1
+54,SKU-0054,Soap Bar x6 (Pack 3),Personal Care,2510,1973,1
+55,SKU-0055,Toothpaste x12,Personal care,350,227,1
+56,SKU-0056,Toothpaste x12 (Pack 2),PERSONAL CARE,9090,5659,1
+57,SKU-0057,Toothpaste x12 (Pack 3),Personal Care,8600,5972,1
+58,SKU-0058,Hand Wash 500ml, Personal Care ,9050,7221,1
+59,SKU-0059,Hand Wash 500ml (Pack 2),PERSONAL CARE,8840,,1
+60,SKU-0060,Hand Wash 500ml (Pack 3),Personal care,960,640,1
+61,SKU-0061,A4 Paper Ream,Stationery,6120,3870,1
+62,SKU-0062,A4 Paper Ream (Pack 2),Stationery,7930,,1
+63,SKU-0063,A4 Paper Ream (Pack 3), Stationery ,6200,5125,1
+64,SKU-0064,Ballpoint Pen x50,Stationery,5210,4070,1
+65,SKU-0065,Ballpoint Pen x50 (Pack 2),stationery,4370,3618,1
+66,SKU-0066,Ballpoint Pen x50 (Pack 3),Stationery,8220,5405,1
+67,SKU-0067,Notebook x12,Stationery,7140,,1
+68,SKU-0068,Notebook x12 (Pack 2),Stationery,810,665,1
+69,SKU-0069,Notebook x12 (Pack 3),Stationery,9430,7154,1
+70,SKU-0070,Stapler Pins x20,Stationery,8230,5605,1
+71,SKU-0071,Stapler Pins x20 (Pack 2),stationery,6590,4808,1
+72,SKU-0072,Stapler Pins x20 (Pack 3),stationery,4690,2915,1
+73,SKU-0073,LED Bulb x10,electronics,940,677,1
+74,SKU-0074,LED Bulb x10 (Pack 2),Electronics,6050,4359,1
+75,SKU-0075,LED Bulb x10 (Pack 3),ELECTRONICS,3450,2835,1
+76,SKU-0076,Extension Lead 3m,Electronics,8520,6869,1
+77,SKU-0077,Extension Lead 3m (Pack 2),Electronics,4590,3729,1
+78,SKU-0078,Extension Lead 3m (Pack 3),electronics,8260,6357,1
+79,SKU-0079,USB Cable x20, Electronics ,9310,5796,1
+80,SKU-0080,USB Cable x20 (Pack 2), Electronics ,6840,5124,1
+81,SKU-0081,USB Cable x20 (Pack 3),Electronics,7480,6132,1
+82,SKU-0082,Ceiling Fan,Electronics,7230,,1
+83,SKU-0083,Ceiling Fan (Pack 2),electronics,910,759,1
+84,SKU-0084,Ceiling Fan (Pack 3),Electronics,6920,5780,1
+85,SKU-0085,Electric Kettle,Electronics,1330,,1
+86,SKU-0086,Electric Kettle (Pack 2),Electronics,1320,1118,1
+87,SKU-0087,Electric Kettle (Pack 3), Electronics ,5610,3916,1

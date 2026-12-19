@@ -1,0 +1,163 @@
+{
+  "pack": "P54 Text-to-SQL Evaluation & Query Review Pack",
+  "business_sample": "Karwan General Trading Wholesale (fictional)",
+  "data": "SAMPLE synthetic data, seed 54; no LLM was run -- candidate SQL is hand-written to represent typical AI drafting errors",
+  "period": "2025-07-01 to 2026-06-30 (plus planted boundary orders)",
+  "row_counts": {
+    "customers": 240,
+    "products": 87,
+    "orders": 2807,
+    "order_items": 6714,
+    "payments": 4132
+  },
+  "completed_orders": 2176,
+  "guest_orders_null_customer": 99,
+  "net_revenue_completed_pkr": 497019665.5,
+  "collected_paid_pkr": 497019667,
+  "questions": 30,
+  "defect_categories": 12,
+  "candidate_pass_before": 6,
+  "candidate_fail_before": 24,
+  "execution_accuracy_before_pct": 20.0,
+  "corrected_pass_after": 30,
+  "execution_accuracy_after_pct": 100.0,
+  "silently_wrong": 23,
+  "loud_error": 1,
+  "empty_result_failures": 2,
+  "scalar_questions_with_error": 16,
+  "median_scalar_pct_error": 39.81,
+  "max_scalar_pct_error": 406.25,
+  "taxonomy": [
+    {
+      "defect_category": "none_correct",
+      "label": "No defect",
+      "review_rule": "Candidate already encodes every business rule.",
+      "questions": 6,
+      "candidate_pass": 6,
+      "candidate_fail": 0,
+      "silently_wrong": 0,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "wrong_status_filter",
+      "label": "Wrong / missing status filter",
+      "review_rule": "Revenue and counts must state which order statuses count; cancelled/refunded/pending never count as revenue.",
+      "questions": 3,
+      "candidate_pass": 0,
+      "candidate_fail": 3,
+      "silently_wrong": 3,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "join_fanout_double_count",
+      "label": "Join fanout / double-count",
+      "review_rule": "Joining two one-to-many sides (items x payments) multiplies rows; aggregate each side separately before joining.",
+      "questions": 3,
+      "candidate_pass": 0,
+      "candidate_fail": 3,
+      "silently_wrong": 3,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "null_handling",
+      "label": "NULL handling",
+      "review_rule": "NOT IN over a nullable column returns nothing; AVG/COUNT silently skip NULLs. Use NOT EXISTS and COALESCE where NULL has a business meaning.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "date_boundary",
+      "label": "Date-boundary off-by-one",
+      "review_rule": "Timestamps need half-open ranges (>= start AND < next period); BETWEEN / <= on dates drops the last day's daytime rows.",
+      "questions": 3,
+      "candidate_pass": 0,
+      "candidate_fail": 3,
+      "silently_wrong": 3,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "aggregation_grain",
+      "label": "Aggregation grain",
+      "review_rule": "Average of lines is not average of orders; grouping by a non-unique name merges different customers/products.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "count_vs_count_distinct",
+      "label": "COUNT vs COUNT DISTINCT",
+      "review_rule": "Counting joined rows is not counting distinct customers/products.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "wrong_join_type",
+      "label": "Wrong join type / anti-join",
+      "review_rule": "INNER JOIN drops the zero rows the question asked for; 'never' questions need LEFT JOIN ... IS NULL or NOT EXISTS.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "integer_division_rounding",
+      "label": "Integer division / rounding",
+      "review_rule": "SQLite integer division truncates; percentages need * 100.0 and deliberate rounding.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "case_sensitive_text",
+      "label": "Case-sensitive text filter",
+      "review_rule": "Raw text has case/whitespace variants; normalise with LOWER(TRIM(...)) on both filter and grouping.",
+      "questions": 2,
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "silently_wrong": 2,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "missing_limit_tiebreak",
+      "label": "Missing LIMIT / tiebreak",
+      "review_rule": "'Top N' needs LIMIT N and a deterministic tiebreak, or the answer changes run to run.",
+      "questions": 1,
+      "candidate_pass": 0,
+      "candidate_fail": 1,
+      "silently_wrong": 1,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "having_vs_where",
+      "label": "HAVING vs WHERE",
+      "review_rule": "Thresholds on aggregates belong in HAVING; the same threshold in WHERE filters raw lines first.",
+      "questions": 1,
+      "candidate_pass": 0,
+      "candidate_fail": 1,
+      "silently_wrong": 1,
+      "loud_error": 0
+    },
+    {
+      "defect_category": "schema_hallucination",
+      "label": "Schema hallucination (loud error)",
+      "review_rule": "Invented column names fail loudly -- the safest failure, caught before any number is believed.",
+      "questions": 1,
+      "candidate_pass": 0,
+      "candidate_fail": 1,
+      "silently_wrong": 0,
+      "loud_error": 1
+    }
+  ],
+  "verification_checks": 154
+}

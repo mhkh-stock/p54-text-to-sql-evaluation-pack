@@ -1,0 +1,241 @@
+customer_id,customer_name,segment,city,region,email,signup_date
+1,Usman Iqbal,Wholesale,Rawalpindi,Punjab,customer1@example.pk,2025-05-09
+2,Hassan Saleem,Wholesale,Multan,Punjab,customer2@example.pk,2024-02-27
+3,Tariq Shah,Online Reseller,Quetta,Balochistan,customer3@example.pk,2024-10-06
+4,Shahid Nawaz,Online Reseller,Lahore,Punjab,,2025-01-20
+5,Usman Chaudhry,Online Reseller,Multan,Punjab,customer5@example.pk,2024-01-27
+6,Maryam Akhtar,Wholesale,lahore,Punjab,customer6@example.pk,2025-10-24
+7,Hamza Butt, Wholesale ,lahore,Punjab,customer7@example.pk,2026-05-19
+8,Hira Malik,Online Reseller,Lahore,Punjab,customer8@example.pk,2025-11-02
+9,Rabia Nawaz,Wholesale,peshawar,KPK,customer9@example.pk,2025-05-29
+10,Fatima Malik,Wholesale,Peshawar,KPK,customer10@example.pk,2025-01-28
+11,Usman Iqbal,Online Reseller,Karachi,Sindh,customer11@example.pk,2024-05-24
+12,Hassan Saleem,online reseller,peshawar,KPK,customer12@example.pk,2024-10-12
+13,Tariq Shah,Wholesale,Rawalpindi,Punjab,,2024-04-18
+14,Shahid Nawaz,Wholesale,Multan,Punjab,customer14@example.pk,2025-07-25
+15,Usman Chaudhry,Online Reseller,Quetta,Balochistan,,2024-09-23
+16,Maryam Akhtar,Wholesale,gujranwala,Punjab,customer16@example.pk,2025-04-25
+17,Hamza Iqbal,Retail,faisalabad,Punjab,customer17@example.pk,2024-08-07
+18,Imran Raza,Wholesale,RAWALPINDI,Punjab,customer18@example.pk,2026-01-31
+19,Iqra Aslam,Retail,quetta,Balochistan,customer19@example.pk,2024-01-18
+20,Ahmed Malik,Wholesale,FAISALABAD,Punjab,customer20@example.pk,2026-04-04
+21,Sana Khan,Online Reseller,Peshawar,KPK,customer21@example.pk,2024-08-21
+22,Mahnoor Shah,RETAIL,Peshawar,KPK,customer22@example.pk,2025-05-12
+23,Zainab Butt,retail,Gujranwala,Punjab,customer23@example.pk,2025-01-15
+24,Hassan Nawaz,Wholesale,Rawalpindi,Punjab,customer24@example.pk,2024-04-17
+25,Hassan Butt,Retail,Quetta,,customer25@example.pk,2026-05-14
+26,Mahnoor Shah,Wholesale,peshawar,KPK,customer26@example.pk,2024-11-24
+27,Zainab Chaudhry,Wholesale,Faisalabad,Punjab,customer27@example.pk,2024-10-07
+28,Hira Nawaz,Online Reseller,Karachi,,,2025-05-14
+29,Mahnoor Butt,Online Reseller,Lahore,Punjab,customer29@example.pk,2024-02-25
+30,Bilal Hanif,retail,Rawalpindi,Punjab,,2025-08-23
+31,Sana Akhtar,retail,LAHORE,Punjab,customer31@example.pk,2026-01-01
+32,Hamza Saleem,Wholesale,Faisalabad,Punjab,customer32@example.pk,2026-01-01
+33,Maryam Malik,Wholesale,Multan,Punjab,customer33@example.pk,2026-01-01
+34,Tariq Hanif,Wholesale,Quetta,Balochistan,customer34@example.pk,2026-01-01
+35,Usman Raza,Wholesale,Faisalabad,Punjab,customer35@example.pk,2026-02-14
+36,Sana Shah,Online Reseller,Faisalabad,Punjab,customer36@example.pk,2026-05-21
+37,Imran Saleem,Retail,Quetta,Balochistan,customer37@example.pk,2024-04-28
+38,Omar Raza,ONLINE RESELLER,Quetta,,,2024-04-11
+39,Imran Hanif,Retail,Gujranwala,Punjab,customer39@example.pk,2025-05-18
+40,Fatima Raza,RETAIL,Lahore,Punjab,customer40@example.pk,2025-04-22
+41,Fatima Akhtar,Wholesale,lahore,Punjab,customer41@example.pk,2026-03-31
+42,Mahnoor Hanif,Wholesale,Peshawar,,customer42@example.pk,2026-03-31
+43,Maryam Ahmed,Retail,FAISALABAD,Punjab,customer43@example.pk,2026-03-31
+44,Usman Nawaz,Online reseller,GUJRANWALA,Punjab,,2024-10-24
+45,Shahid Khan,Online Reseller, Quetta ,Balochistan,customer45@example.pk,2026-05-23
+46,Iqra Malik,online reseller,Karachi,Sindh,customer46@example.pk,2026-01-12
+47,Shahid Farooq,Online Reseller,Rawalpindi,Punjab,customer47@example.pk,2024-10-16
+48,Mahnoor Malik,Online Reseller,Rawalpindi,Punjab,customer48@example.pk,2025-08-27
+49,Hamza Malik,retail,Karachi,Sindh,customer49@example.pk,2025-07-12
+50,Ayesha Malik,retail,Peshawar,KPK,customer50@example.pk,2024-10-26
+51,Tariq Farooq,Online Reseller,Quetta,Balochistan,customer51@example.pk,2024-05-16
+52,Omar Malik,online reseller,Faisalabad,Punjab,customer52@example.pk,2026-01-19
+53,Omar Chaudhry,Online Reseller,RAWALPINDI,Punjab,customer53@example.pk,2026-01-07
+54,Tariq Hanif,retail,Rawalpindi,,,2026-04-21
+55,Imran Farooq,WHOLESALE,Rawalpindi,Punjab,customer55@example.pk,2024-07-24
+56,Hamza Butt,Wholesale,Faisalabad,Punjab,customer56@example.pk,2026-03-07
+57,Iqra Butt,Retail,gujranwala,Punjab,customer57@example.pk,2024-06-04
+58,Rabia Shah,Wholesale,Faisalabad,Punjab,,2024-09-11
+59,Omar Akhtar,WHOLESALE,Faisalabad,,customer59@example.pk,2025-07-01
+60,Tariq Ahmed,Wholesale,Lahore,Punjab,customer60@example.pk,2025-08-17
+61,Hamza Ahmed,Wholesale,Rawalpindi,,customer61@example.pk,2026-02-14
+62,Iqra Akhtar,online reseller,Rawalpindi,Punjab,customer62@example.pk,2025-06-26
+63,Noor Shah,Wholesale,PESHAWAR,KPK,customer63@example.pk,2025-01-17
+64,Tariq Akhtar,online reseller,Rawalpindi,Punjab,customer64@example.pk,2025-05-01
+65,Imran Chaudhry, Wholesale ,faisalabad,,customer65@example.pk,2025-09-20
+66,Maryam Chaudhry,Online reseller,Multan,Punjab,customer66@example.pk,2025-03-27
+67,Rabia Butt,Wholesale,Peshawar,KPK,,2025-02-14
+68,Sana Malik,online reseller,Peshawar,,customer68@example.pk,2024-05-12
+69,Maryam Akhtar,Online Reseller,Faisalabad,Punjab,customer69@example.pk,2024-10-26
+70,Hamza Malik,Online Reseller,Peshawar,,customer70@example.pk,2025-07-01
+71,Omar Malik,RETAIL,Faisalabad,,customer71@example.pk,2024-09-27
+72,Shahid Raza,Retail,Peshawar,KPK,,2026-01-21
+73,Hira Iqbal,Retail,Karachi,Sindh,customer73@example.pk,2024-01-13
+74,Ayesha Saleem,Online Reseller,MULTAN,Punjab,customer74@example.pk,2024-11-01
+75,Omar Shah,Wholesale,faisalabad,Punjab,customer75@example.pk,2026-05-11
+76,Shahid Shah, Wholesale ,Lahore,Punjab,customer76@example.pk,2025-10-05
+77,Hassan Iqbal,Wholesale,Rawalpindi,Punjab,customer77@example.pk,2024-04-09
+78,Bilal Farooq,Retail,Karachi,Sindh,,2024-08-13
+79,Ali Khan,wholesale,Rawalpindi,Punjab,customer79@example.pk,2024-08-30
+80,Sana Farooq,Retail,Faisalabad,,customer80@example.pk,2024-11-11
+81,Ayesha Shah,Online Reseller,Peshawar,KPK,customer81@example.pk,2026-01-14
+82,Mahnoor Farooq,Online Reseller, Peshawar ,KPK,customer82@example.pk,2025-03-29
+83,Tariq Farooq,WHOLESALE,Karachi,Sindh,customer83@example.pk,2025-09-02
+84,Maryam Khan,wholesale,Quetta,Balochistan,customer84@example.pk,2025-04-08
+85,Ali Shah,Online Reseller,lahore,Punjab,customer85@example.pk,2026-04-24
+86,Shahid Nawaz,online reseller,Quetta,,customer86@example.pk,2025-09-26
+87,Ahmed Malik,Online Reseller,faisalabad,Punjab,,2024-07-06
+88,Zainab Malik,Retail, Karachi ,Sindh,customer88@example.pk,2024-02-13
+89,Maryam Butt,Online Reseller,Gujranwala,Punjab,customer89@example.pk,2025-05-04
+90,Sana Hanif,Wholesale,Rawalpindi,Punjab,,2024-03-30
+91,Rabia Malik,RETAIL,PESHAWAR,,customer91@example.pk,2024-01-26
+92,Zainab Chaudhry,Online Reseller,multan,Punjab,customer92@example.pk,2024-07-12
+93,Iqra Ahmed,Wholesale,Lahore,Punjab,customer93@example.pk,2024-10-12
+94,Ahmed Khan,Wholesale,FAISALABAD,Punjab,customer94@example.pk,2024-01-26
+95,Rabia Khan,Online Reseller,Lahore,Punjab,customer95@example.pk,2024-02-18
+96,Ahmed Ahmed, Retail ,Multan,Punjab,,2026-03-29
+97,Tariq Butt,WHOLESALE,Lahore,Punjab,,2026-03-05
+98,Fatima Farooq,Wholesale,Rawalpindi,,,2026-01-13
+99,Rabia Chaudhry,retail,Lahore,,customer99@example.pk,2024-07-25
+100,Iqra Iqbal,Retail,Peshawar,KPK,customer100@example.pk,2024-08-26
+101,Ali Iqbal, Wholesale ,peshawar,KPK,customer101@example.pk,2024-04-23
+102,Ali Shah,Online Reseller, Karachi ,Sindh,customer102@example.pk,2024-01-05
+103,Omar Khan, Online Reseller ,multan,,customer103@example.pk,2024-10-21
+104,Usman Hanif,Online Reseller,Peshawar,KPK,customer104@example.pk,2024-08-08
+105,Mahnoor Farooq,wholesale,FAISALABAD,Punjab,customer105@example.pk,2024-09-27
+106,Usman Aslam,Wholesale,Multan,Punjab,customer106@example.pk,2025-04-10
+107,Fatima Nawaz,Retail,Faisalabad,Punjab,customer107@example.pk,2024-09-15
+108,Hamza Ahmed,Online reseller,Peshawar,KPK,,2025-02-02
+109,Fatima Shah,Wholesale, Gujranwala ,Punjab,customer109@example.pk,2025-08-27
+110,Iqra Ahmed,Retail, Faisalabad ,Punjab,customer110@example.pk,2024-08-03
+111,Ayesha Hanif,Wholesale,LAHORE,Punjab,customer111@example.pk,2026-01-11
+112,Zainab Raza,online reseller,Karachi,Sindh,,2025-11-20
+113,Rabia Nawaz,Retail,Karachi,Sindh,customer113@example.pk,2025-03-08
+114,Ali Akhtar,WHOLESALE,PESHAWAR,,customer114@example.pk,2024-08-03
+115,Omar Hanif,Retail,Faisalabad,Punjab,,2025-09-01
+116,Hira Butt,Retail,Lahore,Punjab,customer116@example.pk,2025-07-06
+117,Hamza Shah,Retail,Karachi,,customer117@example.pk,2025-11-26
+118,Maryam Khan,Wholesale,gujranwala,Punjab,customer118@example.pk,2024-10-29
+119,Hamza Malik,Wholesale,Gujranwala,Punjab,customer119@example.pk,2024-02-12
+120,Ali Chaudhry,Online Reseller,karachi,Sindh,customer120@example.pk,2024-02-12
+121,Sana Malik,Wholesale,PESHAWAR,KPK,,2025-07-15
+122,Mahnoor Iqbal,Retail,Quetta,,customer122@example.pk,2025-05-06
+123,Mahnoor Iqbal,Retail, Karachi ,Sindh,customer123@example.pk,2025-08-11
+124,Rabia Akhtar,Retail, Gujranwala ,Punjab,customer124@example.pk,2024-10-28
+125,Noor Butt, Retail ,LAHORE,Punjab,customer125@example.pk,2026-04-18
+126,Maryam Akhtar,WHOLESALE,Gujranwala,Punjab,customer126@example.pk,2025-01-29
+127,Hira Raza,Retail,Quetta,Balochistan,customer127@example.pk,2025-02-15
+128,Usman Chaudhry,Online Reseller,PESHAWAR,KPK,customer128@example.pk,2025-05-30
+129,Noor Khan,Online Reseller,Quetta,Balochistan,customer129@example.pk,2024-12-05
+130,Mahnoor Hanif,ONLINE RESELLER,peshawar,KPK,customer130@example.pk,2026-02-24
+131,Noor Aslam,Retail,Multan,Punjab,,2025-12-08
+132,Rabia Khan,Wholesale, Rawalpindi ,Punjab,customer132@example.pk,2025-08-10
+133,Rabia Ahmed,Wholesale,MULTAN,Punjab,customer133@example.pk,2024-11-04
+134,Hira Chaudhry,Wholesale,Faisalabad,Punjab,customer134@example.pk,2024-11-27
+135,Ali Aslam,Wholesale,Karachi,Sindh,customer135@example.pk,2025-01-13
+136,Imran Khan, Online Reseller , Rawalpindi ,Punjab,customer136@example.pk,2025-10-14
+137,Tariq Nawaz,Wholesale,Karachi,Sindh,customer137@example.pk,2024-04-07
+138,Maryam Butt,Retail,Gujranwala,Punjab,customer138@example.pk,2025-07-28
+139,Hassan Akhtar,retail,Quetta,Balochistan,customer139@example.pk,2026-02-26
+140,Shahid Ahmed,Online Reseller,Faisalabad,Punjab,customer140@example.pk,2026-06-12
+141,Bilal Khan,Online Reseller,Quetta,Balochistan,customer141@example.pk,2024-02-07
+142,Ayesha Khan,Online Reseller, Peshawar ,KPK,customer142@example.pk,2025-06-15
+143,Hamza Raza, Online Reseller ,lahore,,customer143@example.pk,2025-11-27
+144,Ayesha Iqbal,Wholesale, Karachi ,Sindh,customer144@example.pk,2025-09-07
+145,Maryam Akhtar,wholesale,Gujranwala,Punjab,customer145@example.pk,2024-02-11
+146,Hira Saleem,Retail,FAISALABAD,Punjab,customer146@example.pk,2025-08-23
+147,Iqra Iqbal,WHOLESALE,Gujranwala,Punjab,customer147@example.pk,2024-05-19
+148,Zainab Hanif,Retail,Gujranwala,Punjab,customer148@example.pk,2024-05-11
+149,Usman Khan,Wholesale,Peshawar,KPK,customer149@example.pk,2025-12-27
+150,Maryam Butt,Online reseller,LAHORE,,customer150@example.pk,2025-01-17
+151,Mahnoor Farooq,Online Reseller,Lahore,Punjab,,2025-02-01
+152,Noor Butt,retail,Peshawar,,customer152@example.pk,2025-08-09
+153,Iqra Saleem,Retail,Faisalabad,Punjab,,2025-09-19
+154,Noor Khan,Retail,Karachi,Sindh,,2025-08-30
+155,Hira Shah,wholesale,Multan,Punjab,customer155@example.pk,2026-02-20
+156,Fatima Raza,RETAIL,multan,Punjab,customer156@example.pk,2024-07-03
+157,Zainab Farooq,Wholesale,Peshawar,KPK,customer157@example.pk,2026-02-12
+158,Shahid Raza,Retail,Karachi,Sindh,customer158@example.pk,2025-12-24
+159,Hassan Butt,Wholesale, Lahore ,Punjab,customer159@example.pk,2025-12-10
+160,Ahmed Akhtar,Online Reseller,Faisalabad,Punjab,customer160@example.pk,2025-01-29
+161,Ali Farooq,Online Reseller,rawalpindi,Punjab,,2025-10-28
+162,Ali Hanif,Retail,Gujranwala,Punjab,customer162@example.pk,2024-07-01
+163,Hamza Khan,Online Reseller,FAISALABAD,Punjab,customer163@example.pk,2025-03-06
+164,Hamza Nawaz,Online Reseller,Peshawar,KPK,customer164@example.pk,2026-02-27
+165,Sana Chaudhry,Retail,Lahore,Punjab,customer165@example.pk,2025-11-06
+166,Ali Raza,Retail,Rawalpindi,Punjab,customer166@example.pk,2024-05-27
+167,Bilal Shah,Online Reseller,rawalpindi,Punjab,customer167@example.pk,2025-08-27
+168,Hamza Hanif,Online Reseller,Rawalpindi,Punjab,customer168@example.pk,2024-08-29
+169,Sana Saleem, Wholesale ,Quetta,Balochistan,,2024-07-04
+170,Omar Raza,Online Reseller,Quetta,Balochistan,customer170@example.pk,2026-06-03
+171,Hassan Hanif,Retail,Gujranwala,Punjab,customer171@example.pk,2024-08-31
+172,Ahmed Hanif,Wholesale,Lahore,Punjab,customer172@example.pk,2026-02-14
+173,Hassan Shah, Online Reseller ,Karachi,Sindh,customer173@example.pk,2024-01-10
+174,Usman Ahmed,Online Reseller,Quetta,Balochistan,customer174@example.pk,2025-04-09
+175,Mahnoor Ahmed,Wholesale,GUJRANWALA,Punjab,customer175@example.pk,2025-03-08
+176,Bilal Ahmed,Retail,Lahore,Punjab,customer176@example.pk,2024-04-12
+177,Mahnoor Shah, Wholesale ,Faisalabad,Punjab,customer177@example.pk,2025-11-11
+178,Noor Khan,Wholesale,Karachi,,customer178@example.pk,2025-08-15
+179,Mahnoor Khan,Wholesale,GUJRANWALA,Punjab,customer179@example.pk,2024-04-11
+180,Tariq Hanif,Wholesale,Gujranwala,Punjab,customer180@example.pk,2025-01-01
+181,Iqra Hanif,Online Reseller, Peshawar ,KPK,customer181@example.pk,2025-05-22
+182,Ayesha Khan,online reseller,MULTAN,Punjab,customer182@example.pk,2026-04-27
+183,Fatima Butt,Wholesale,Peshawar,KPK,customer183@example.pk,2026-03-20
+184,Ahmed Akhtar,Wholesale,Karachi,Sindh,,2024-04-05
+185,Maryam Farooq,wholesale,FAISALABAD,Punjab,customer185@example.pk,2026-01-30
+186,Zainab Butt,Wholesale,Peshawar,KPK,customer186@example.pk,2026-04-17
+187,Zainab Ahmed,Retail,Multan,Punjab,customer187@example.pk,2025-11-17
+188,Sana Raza,Online Reseller,karachi,,customer188@example.pk,2026-05-29
+189,Hamza Akhtar,Online reseller,Faisalabad,Punjab,,2025-03-10
+190,Ayesha Hanif,Wholesale,Peshawar,KPK,customer190@example.pk,2024-06-11
+191,Usman Aslam,Retail,Faisalabad,Punjab,customer191@example.pk,2024-04-23
+192,Noor Farooq, Retail ,Quetta,Balochistan,customer192@example.pk,2024-03-13
+193,Imran Nawaz,Retail,Quetta,,,2025-07-09
+194,Hamza Shah,Online reseller,PESHAWAR,KPK,customer194@example.pk,2024-03-04
+195,Hira Akhtar,Wholesale, Lahore ,Punjab,customer195@example.pk,2025-05-13
+196,Hassan Saleem,WHOLESALE,peshawar,KPK,customer196@example.pk,2024-01-20
+197,Zainab Iqbal,Online reseller,faisalabad,Punjab,customer197@example.pk,2026-02-26
+198,Hassan Chaudhry,retail,Lahore,,customer198@example.pk,2024-09-13
+199,Mahnoor Aslam,Retail,Multan,Punjab,,2024-03-01
+200,Rabia Hanif,Retail,Multan,Punjab,customer200@example.pk,2026-05-23
+201,Omar Ahmed,Wholesale,MULTAN,Punjab,,2024-09-13
+202,Tariq Butt,Online Reseller,Rawalpindi,Punjab,customer202@example.pk,2025-11-20
+203,Shahid Aslam,Online Reseller, Multan ,Punjab,,2024-07-18
+204,Imran Iqbal,online reseller,Rawalpindi,Punjab,,2024-07-06
+205,Noor Hanif,Wholesale,Karachi,,customer205@example.pk,2024-03-13
+206,Tariq Iqbal,RETAIL,Faisalabad,Punjab,customer206@example.pk,2024-09-27
+207,Ayesha Malik,Wholesale,Faisalabad,Punjab,customer207@example.pk,2024-09-18
+208,Tariq Butt,RETAIL,Karachi,Sindh,customer208@example.pk,2025-04-05
+209,Shahid Aslam,Retail, Peshawar ,KPK,,2026-03-02
+210,Mahnoor Raza,Retail,Lahore,Punjab,customer210@example.pk,2024-06-04
+211,Bilal Hanif,Wholesale,Faisalabad,Punjab,customer211@example.pk,2024-09-09
+212,Imran Raza,Online Reseller,Lahore,Punjab,customer212@example.pk,2025-09-09
+213,Noor Khan,Wholesale, Multan ,Punjab,customer213@example.pk,2024-12-07
+214,Ali Ahmed,Wholesale,Faisalabad,Punjab,customer214@example.pk,2025-08-24
+215,Usman Farooq, Retail ,Faisalabad,Punjab,customer215@example.pk,2025-10-24
+216,Hassan Chaudhry,wholesale,FAISALABAD,Punjab,,2024-01-28
+217,Maryam Saleem,RETAIL,Peshawar,,,2026-01-30
+218,Sana Raza,ONLINE RESELLER,rawalpindi,,customer218@example.pk,2026-02-14
+219,Bilal Saleem,Retail,LAHORE,Punjab,customer219@example.pk,2025-01-26
+220,Usman Ahmed,online reseller,Multan,Punjab,customer220@example.pk,2026-03-25
+221,Ali Akhtar,Retail, Multan ,Punjab,customer221@example.pk,2024-03-15
+222,Ali Nawaz,Online Reseller, Gujranwala ,Punjab,customer222@example.pk,2024-10-22
+223,Usman Aslam,Retail,Gujranwala,,customer223@example.pk,2026-01-24
+224,Zainab Malik,Online Reseller,Lahore,Punjab,customer224@example.pk,2025-09-02
+225,Ayesha Khan,Online Reseller,Rawalpindi,Punjab,customer225@example.pk,2026-02-17
+226,Rabia Ahmed,Retail,Rawalpindi,Punjab,customer226@example.pk,2025-11-25
+227,Mahnoor Hanif,Wholesale,Quetta,Balochistan,,2025-08-08
+228,Noor Nawaz,Online reseller,Lahore,Punjab,customer228@example.pk,2025-09-28
+229,Noor Butt,Wholesale,Quetta,Balochistan,customer229@example.pk,2024-09-18
+230,Shahid Aslam,Online Reseller,GUJRANWALA,Punjab,customer230@example.pk,2024-09-09
+231,Zainab Aslam,ONLINE RESELLER,Rawalpindi,Punjab,customer231@example.pk,2026-01-23
+232,Maryam Ahmed,retail,Multan,Punjab,customer232@example.pk,2024-12-26
+233,Zainab Butt,Online Reseller,Lahore,Punjab,customer233@example.pk,2025-02-27
+234,Ayesha Khan,Wholesale,Peshawar,,customer234@example.pk,2024-03-19
+235,Hira Aslam,RETAIL,Gujranwala,,,2026-02-19
+236,Mahnoor Shah,Retail,Lahore,Punjab,customer236@example.pk,2024-11-02
+237,Iqra Saleem,Retail,Quetta,Balochistan,customer237@example.pk,2025-08-12
+238,Imran Aslam, Online Reseller ,MULTAN,Punjab,customer238@example.pk,2026-03-04
+239,Ayesha Malik,Wholesale,Quetta,Balochistan,customer239@example.pk,2025-10-10
+240,Shahid Akhtar,ONLINE RESELLER,KARACHI,Sindh,customer240@example.pk,2025-01-21

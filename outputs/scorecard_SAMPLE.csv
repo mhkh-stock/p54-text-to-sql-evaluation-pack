@@ -1,0 +1,17 @@
+metric,value
+questions,30
+defect_categories,12
+candidate_pass_before,6
+candidate_fail_before,24
+execution_accuracy_before_pct,20.0
+corrected_pass_after,30
+execution_accuracy_after_pct,100.0
+silently_wrong,23
+loud_error,1
+empty_result_failures,2
+scalar_questions_with_error,16
+median_scalar_pct_error,39.81
+max_scalar_pct_error,406.25
+completed_orders,2176
+net_revenue_completed_pkr,497019665.5
+collected_paid_pkr,497019667
